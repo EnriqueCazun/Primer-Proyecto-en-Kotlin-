@@ -1,0 +1,19 @@
+
+===== FACTURA =====
+Laptop | Cantidad: 5 | Total: 4500.0
+
+Subtotal: 4500.0
+IVA: 585.0
+TOTAL: 5085.0
+
+
+===== FACTURA =====
+Laptop | Cantidad: 5 | Total: 4500.0
+Mouse | Cantidad: 10 | Total: 250.0
+Teclado | Cantidad: 7 | Total: 350.0
+Monitor | Cantidad: 3 | Total: 900.0
+
+Subtotal: 6000.0
+IVA: 780.0
+TOTAL: 6780.0
+
