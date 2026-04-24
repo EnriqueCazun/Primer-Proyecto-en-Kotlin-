@@ -7,8 +7,8 @@ import java.util.Properties
 
 object EmailSender {
 
-    private const val remitente = "enriquecazun1@gmail.com"
-    private const val password = "fryf pmej evpa mabr"
+    private const val remitente = "@gmail.com"
+    private const val password = ""
 
     fun enviarFactura(destinatario: String, contenido: String) {
 
